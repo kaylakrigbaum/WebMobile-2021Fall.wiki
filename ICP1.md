@@ -21,10 +21,10 @@ Creating & Setting Up Repo:
 
 ![Source & Documentation](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%205.06.12%20PM.png)
 
-6. Create index.js document and place it into source folder
+6. Create changes and push the change
 
+![Make Changes](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%203.56.02%20PM.png)
 
+7. Push this change and make pull request
 
-7. Push this change
-8. Create pull request for change
-9. Merge change
+![Pull request](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%203.58.06%20PM.png)
