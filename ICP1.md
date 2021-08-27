@@ -6,10 +6,25 @@ Initial Setup:
 Creating & Setting Up Repo:
 1. Create the repo (I forgot to create a screenshot, my apologies)
 2. Cloning the repo GitHub desktop
+
+![Clone The Repo](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%203.49.47%20PM.png)
+
 3. Show that you have WebStorm installed on your machine
+
+![WebStorm](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%205.00.31%20PM.png)
+
 4. Create README file
+
+![README](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%203.58.49%20PM.png)
+
 5. Add Source and Documentation folders inside of ICP1 folder
+
+![Source & Documentation](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%205.06.12%20PM.png)
+
 6. Create index.js document and place it into source folder
+
+
+
 7. Push this change
 8. Create pull request for change
 9. Merge change
