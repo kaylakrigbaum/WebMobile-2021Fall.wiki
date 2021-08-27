@@ -6,4 +6,5 @@ Initial Setup:
 Creating & Setting Up Repo:
 1. Create the repo
 2. Cloning the repo GitHub desktop 
+![](ICP1/Documentation/Screen Shot 2021-08-27 at 3.49.47 PM.png)
 3. 
