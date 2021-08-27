@@ -3,6 +3,8 @@ Initial Setup:
 2. I already had GitHub desktop, thus I just opened the application.
 3. I already had WebStorm and license, thus I just opened the application.
 
+![First](https://github.com/kaylakrigbaum/WebMobile-2021Fall/blob/main/ICP1/Documentation/Screen%20Shot%202021-08-27%20at%203.49.47%20PM.png)
+
 Creating & Setting Up Repo:
 1. Create the repo (I forgot to create a screenshot, my apologies)
 2. Cloning the repo GitHub desktop
